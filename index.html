@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drawing App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="toolbar">
+    <button onclick="setTool('pencil')">✏️ Pencil</button>
+    <button onclick="setTool('eraser')">🧽 Eraser</button>
+    <input type="color" id="colorPicker" value="#000000">
+    <input type="range" id="lineWidth" min="1" max="20" value="2">
+    <button onclick="clearCanvas()">🗑️ Clear</button>
+    <button onclick="downloadCanvas()">💾 Save</button>
+  </div>
+
+  <canvas id="draw" width="800" height="600"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
